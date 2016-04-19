@@ -15,7 +15,7 @@ Arduino 1.6.0 with Ambit Addons (bundled with firmware)
 Marlin4due fork: https://github.com/ultimachine/Marlin4Due
 
 ### Install Arduino Ambit Addons
-Copy the ultimachine folder bundled with Marlin4due into your Arduino 1.6.0 hardware folder. Check that the Ambit board shows up in 'Tools -> Board -> Ambit'
+Copy the 'ultimachine' folder bundled with Marlin4due into your Arduino 1.6.0 hardware folder. Check that the Ambit board shows up in 'Tools -> Board -> Ambit'
 
 Marlin4Due/ArduinoAddons/Arduino_1.6.0/hardware/ultimachine
 
