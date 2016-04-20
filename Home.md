@@ -8,6 +8,9 @@
 * USB Isolation: ADUM4160.
 
 
+### Schematic
+https://raw.githubusercontent.com/ultimachine/Archim/567d44b187b52719a4aaf4db5350c280a62d284d/ProjectOutputs/Archim_0.2a_No%20Variations_VarRevNo.PDF
+
 ### Software requirements
 Arduino 1.6.0 with Ambit Addons (bundled with firmware)
 
