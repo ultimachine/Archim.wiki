@@ -17,19 +17,31 @@ Arduino 1.6.0 with Ambit Addons (bundled with firmware)
 ### Firmware
 Marlin4due fork: https://github.com/ultimachine/Marlin4Due
 
+Recommended Branch: https://github.com/ultimachine/Marlin4Due/tree/Ambit_SPIFLASH-merged
+* fixes auto bed leveling (ignoring z offset)
+* fixes RepRapDiscount GLCD.
+* experimentally working SPIFLASH as configuration storage.
+
+### Experimental Addons
+Allows upload without manual erase. Fixes usb speed warning. **Minimally Tested**
+
+https://github.com/ultimachine/Marlin4Due/tree/ambit-addons160
+
+* fixes usb speed warnings.
+* fixes automatic bootloader mode on upload.
+
 ### Install Arduino Ambit Addons
 Copy the 'ultimachine' folder bundled with Marlin4due into your Arduino 1.6.0 hardware folder. Check that the Ambit board shows up in 'Tools -> Board -> Ambit'
 
 Marlin4Due/ArduinoAddons/Arduino_1.6.0/hardware/ultimachine
 
 ### Erase Firmware
-Uploading new firmware requires an erase every time. Hold Erase and Press Reset.
-It is possible to have Arduino perform an automatic erase in future addons.
+Hold the erase button and press the reset button. 
 
 ### Windows verify bootloader:
 The 'Bossa Program Port' (COM port) will show up in Device Manager on Windows. 
 
-### Linux verify bootloader
+### Linux verify bootloader mode
 Under linux you can verify the bootloader is running with 'lsusb' command showing the following info:
 
 ID 03eb:6124 Atmel Corp. at91sam SAMBA bootloader
