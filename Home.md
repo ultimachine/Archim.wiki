@@ -7,6 +7,12 @@
 * SPIFLASH: replacement for EEPROM. 
 * USB Isolation: ADUM4160.
 
+### Considerations when upgrading from Rambo.
+* Stepper Drivers run at 32 microstepping instead of 16 microstepping.
+* On board microSD card reader.
+* Not backwards compatible with old Marlin firmwares.
+* No persistent COM port when powered off (uses native usb). Can crash host software if you fail to disconnect first.
+* CPU runs at 3.3V. Peripherals need to be compatible with 3.3V logic levels.
 
 ### Schematic
 https://raw.githubusercontent.com/ultimachine/Archim/567d44b187b52719a4aaf4db5350c280a62d284d/ProjectOutputs/Archim_0.2a_No%20Variations_VarRevNo.PDF
