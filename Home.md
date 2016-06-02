@@ -8,6 +8,10 @@
 * SPIFLASH: replacement for EEPROM. 
 * USB Isolation: ADUM4160.
 
+### Status
+* Development Status: Under Development
+* Availability: Not Released
+
 ### Considerations when upgrading from Rambo.
 * Stepper Drivers run at 32 microstepping instead of 16 microstepping.
 * On board microSD card reader.
