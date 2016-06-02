@@ -1,4 +1,5 @@
 #Archim prototype v0.2a
+![](https://raw.githubusercontent.com/ultimachine/Archim/f3092cc149fcad3d60e6064343e2a3c0e30871ce/ProjectOutputs/Photos/archim0.2a.jpg)
 
 ### Specification
 * CPU: atsam3x8e
