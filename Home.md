@@ -33,6 +33,16 @@ Recommended Branch: https://github.com/ultimachine/Marlin4Due/tree/Ambit_SPIFLAS
 * fixes RepRapDiscount GLCD.
 * experimentally working SPIFLASH as configuration storage.
 
+### Configuring Firmware (Archim Specific)
+* Microstep Mode
+Configuration_adv.h:
+
+`#define MICROSTEP_MODES {32,32,32,32,32} // [1,2,4,8,16,32]`
+* Stepper Motor Current
+pins_AMBIT.h:
+
+`#define DEFAULT_PWM_MOTOR_CURRENT  {1000, 1000, 1000, 1000, 1000} //X Y Z E0 E1, 1000 = 1000mAh`
+
 ### Experimental Addons
 Allows upload without manual erase. Fixes usb speed warning. **Minimally Tested**
 
