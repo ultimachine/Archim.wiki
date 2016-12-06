@@ -28,11 +28,6 @@ Arduino 1.6.0 with Ambit Addons (bundled with firmware)
 ### Firmware
 Marlin4due fork: https://github.com/ultimachine/Marlin4Due
 
-Recommended Branch: https://github.com/ultimachine/Marlin4Due/tree/Ambit_SPIFLASH-merged
-* fixes auto bed leveling (ignoring z offset)
-* fixes RepRapDiscount GLCD.
-* experimentally working SPIFLASH as configuration storage.
-
 ### Configuring Firmware (Archim Specific)
 * Microstep Mode
 Configuration_adv.h:
