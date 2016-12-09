@@ -1,5 +1,5 @@
-#Archim prototype v0.2a
-![](https://raw.githubusercontent.com/ultimachine/Archim/f3092cc149fcad3d60e6064343e2a3c0e30871ce/ProjectOutputs/Photos/archim0.2a.jpg)
+#Archim prototype v0.3b
+![](https://raw.githubusercontent.com/ultimachine/Archim/master/ProjectOutputs/Photos/archim0.3b.jpg)
 
 ### Specification
 * CPU: atsam3x8e
@@ -20,13 +20,21 @@
 * CPU runs at 3.3V. Peripherals need to be compatible with 3.3V logic levels.
 
 ### Schematic
-https://raw.githubusercontent.com/ultimachine/Archim/567d44b187b52719a4aaf4db5350c280a62d284d/ProjectOutputs/Archim_0.2a_No%20Variations_VarRevNo.PDF
-
-### Software requirements
-Arduino 1.6.0 with Ambit Addons (bundled with firmware)
+https://github.com/ultimachine/Archim/blob/master/ProjectOutputs/Archim_0.3b_No%20Variations_VarRevNo.PDF
 
 ### Firmware
-Marlin4due fork: https://github.com/ultimachine/Marlin4Due
+Marlin4due fork (requires archim arduino addons)
+* https://github.com/ultimachine/Marlin4Due
+
+### Install Arduino Addons
+The firmware requires Arduino 1.6.9+ with the Archim board option added. 
+
+* From the Arduino File menu select Preferences. 
+* Add the following URL to "Additional Board Manager URLs" section.
+* https://raw.githubusercontent.com/ultimachine/ArduinoAddons/master/package_ultimachine_index.json
+* The Board Manager is found at the top of the Tools->Board selection menu. 
+* Open the Board Manager and the list boards will automatically update. 
+* Search for Archim and install.
 
 ### Configuring Firmware (Archim Specific)
 * Microstep Mode
@@ -38,21 +46,8 @@ pins_AMBIT.h:
 
 `#define DEFAULT_PWM_MOTOR_CURRENT  {1000, 1000, 1000, 1000, 1000} //X Y Z E0 E1, 1000 = 1000mAh`
 
-### Experimental Addons
-Allows upload without manual erase. Fixes usb speed warning. **Minimally Tested**
-
-https://github.com/ultimachine/Marlin4Due/tree/ambit-addons160
-
-* fixes usb speed warnings.
-* fixes automatic bootloader mode on upload.
-
-### Install Arduino Ambit Addons
-Copy the 'ultimachine' folder bundled with Marlin4due into your Arduino 1.6.0 hardware folder. Check that the Ambit board shows up in 'Tools -> Board -> Ambit'
-
-Marlin4Due/ArduinoAddons/Arduino_1.6.0/hardware/ultimachine
-
 ### Erase Firmware
-Hold the erase button and press the reset button. 
+Hold the erase button and press the reset button. The board will now boot into the Bossa bootloader.
 
 ### Windows verify bootloader:
 The 'Bossa Program Port' (COM port) will show up in Device Manager on Windows. 
