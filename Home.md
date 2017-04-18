@@ -1,5 +1,5 @@
-#Archim prototype v0.3b
-![](https://raw.githubusercontent.com/ultimachine/Archim/master/ProjectOutputs/Photos/archim0.3b.jpg)
+#Archim 1.0a
+![](https://cdn.shopify.com/s/files/1/1223/5992/products/ArchimV10A_1024x1024_ba243531-cc09-4a51-a377-420acf8ea3c9_1024x1024.jpg)
 
 ### Specification
 * CPU: atsam3x8e
@@ -9,18 +9,19 @@
 * USB Isolation: ADUM4160.
 
 ### Status
-* Development Status: Under Development
-* Availability: Not Released
+* Development Status: Released 1.0 version of hardware. Still needs Firmware development.
+* Availability: www.ultimachine.com
 
 ### Considerations when upgrading from Rambo.
 * Stepper Drivers run at 32 microstepping instead of 16 microstepping.
 * On board microSD card reader.
-* Not backwards compatible with old Marlin firmwares.
+* Not backwards compatible with old Marlin firmware(s).
 * No persistent COM port when powered off (uses native usb). Can crash host software if you fail to disconnect first.
 * CPU runs at 3.3V. Peripherals need to be compatible with 3.3V logic levels.
 
 ### Schematic
-https://github.com/ultimachine/Archim/blob/master/ProjectOutputs/Archim_0.3b_No%20Variations_VarRevNo.PDF
+* 1.0a: https://raw.githubusercontent.com/ultimachine/Archim/f6c584c9b694ba4924ba8b71d80f514f9f5106bb/Project%20Outputs%20for%20Archim_1.0a/Archim_1.0a%20SCHEMATIC%2020170418.PDF
+* 0.3b: https://github.com/ultimachine/Archim/blob/master/ProjectOutputs/Archim_0.3b_No%20Variations_VarRevNo.PDF
 
 ### Firmware
 Marlin4due fork (requires archim arduino addons)
