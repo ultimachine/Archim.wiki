@@ -1,5 +1,8 @@
-#Archim 1.0a
+## Archim 1.0a
 ![](https://cdn.shopify.com/s/files/1/1223/5992/products/ArchimV10A_1024x1024_ba243531-cc09-4a51-a377-420acf8ea3c9_1024x1024.jpg)
+
+## Connection Diagram
+![](https://raw.githubusercontent.com/ultimachine/Archim/97861b80ba2b2045f8c8c4ae9caced973ba8e169/Project%20Outputs%20for%20Archim_1.0a/Archim1.0A_connections.png)
 
 ### Specification
 * CPU: atsam3x8e
