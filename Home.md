@@ -64,6 +64,10 @@ ID 03eb:6124 Atmel Corp. at91sam SAMBA bootloader
 ### USB Notes
 The board requires custom ArduinoAddons for USB to function. The USB isolator we use only functions at Full Speed and the Arduino Due core only functions at High Speed. Currently we have ArduinoAddons for Arduino 1.6.0 distributed with a Marlin4due fork.
 
+### USB Driver
+* Windows 10, Linux and Mac use CDC interface and have hardware driver built in.
+* Windows legacy can use hardware driver: [RAMBo_USBdriver.zip](https://web.archive.org/web/20150912030832/https://ultimachine.com/sites/default/files/RAMBo_USBdriver.zip)
+
 ### Troubleshooting
 Lost COM port after flashing: Flashing the board using the Arduino Due core will cause the USB to not function. To fix perform a manual erase.
 
